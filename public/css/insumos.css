@@ -1,0 +1,91 @@
+/**
+ * Estilos do plugin Insumos
+ */
+
+/* Níveis de estoque */
+.stock-ok {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.stock-warning {
+    color: #ffc107;
+    font-weight: bold;
+}
+
+.stock-critical {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* Badges de status */
+.badge-status-active {
+    background-color: #28a745;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.badge-status-estornado {
+    background-color: #6c757d;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+/* Cards de estatísticas */
+.stat-card {
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Botão de estorno */
+.btn-estorno:hover {
+    background-color: #c82333 !important;
+}
+
+/* Tabs */
+.tabs ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    display: flex;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.tabs ul li {
+    margin-right: 5px;
+}
+
+.tabs ul li a {
+    display: block;
+    padding: 10px 20px;
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-bottom: none;
+    border-radius: 5px 5px 0 0;
+    text-decoration: none;
+    color: #495057;
+}
+
+.tabs ul li.active a {
+    background: white;
+    border-bottom: 1px solid white;
+    margin-bottom: -1px;
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* Autocomplete */
+.ui-autocomplete {
+    max-height: 300px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 1000 !important;
+}

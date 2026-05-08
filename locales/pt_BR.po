@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Insumos 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: 2025-01-01 00:00+0000\n"
+"Last-Translator: Seu Nome\n"
+"Language-Team: Portuguese (Brazil)\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Insumos"
+msgstr "Insumos"
+
+msgid "Movimentação"
+msgstr "Movimentação"
+
+msgid "Movimentações"
+msgstr "Movimentações"
+
+msgid "Saídas por chamado"
+msgstr "Saídas por chamado"
+
+msgid "Estoque disponível"
+msgstr "Estoque disponível"
+
+msgid "Estoque zerado"
+msgstr "Estoque zerado"
+
+msgid "Estoque baixo"
+msgstr "Estoque baixo"
+
+msgid "Estoque adequado"
+msgstr "Estoque adequado"
+
+msgid "Adicionar Insumo"
+msgstr "Adicionar Insumo"
+
+msgid "Insumos Utilizados"
+msgstr "Insumos Utilizados"
+
+msgid "Estornar"
+msgstr "Estornar"
+
+msgid "Confirmar estorno?"
+msgstr "Confirmar estorno?"
+
+msgid "Saída"
+msgstr "Saída"
+
+msgid "Estorno"
+msgstr "Estorno"
+
+msgid "Entrada"
+msgstr "Entrada"
+
+msgid "Ativo"
+msgstr "Ativo"
+
+msgid "Estornado"
+msgstr "Estornado"
+
+msgid "Cancelado"
+msgstr "Cancelado"
+
+msgid "Relatório de Insumos"
+msgstr "Relatório de Insumos"
+
+msgid "Consumido Hoje"
+msgstr "Consumido Hoje"
+
+msgid "Consumido no Mês"
+msgstr "Consumido no Mês"
+
+msgid "Mais Utilizado"
+msgstr "Mais Utilizado"
+
+msgid "Ranking de Insumos Mais Utilizados"
+msgstr "Ranking de Insumos Mais Utilizados"
+
+msgid "Consumo por Técnico"
+msgstr "Consumo por Técnico"
+
+msgid "Movimentações no Período"
+msgstr "Movimentações no Período"
+
+msgid "Exportar CSV"
+msgstr "Exportar CSV"
+
+msgid "Limite de estoque baixo"
+msgstr "Limite de estoque baixo"
+
+msgid "Habilitar notificações"
+msgstr "Habilitar notificações"
+
+msgid "Estorno automático ao excluir chamado"
+msgstr "Estorno automático ao excluir chamado"
+
+msgid "Código de Movimentação"
+msgstr "Código de Movimentação"
+
+msgid "Prefixo"
+msgstr "Prefixo"
+
+msgid "Próximo número"
+msgstr "Próximo número"
